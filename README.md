@@ -37,11 +37,11 @@
         <p>Lorem ipsum dolor sit amet, consectetur adispiscing elit. Aliquam at apien porttitor urna elementum lacinia. In id magna pulvinar, ultricies lorem id, vehicula elit. Aliquam eu luctus nisl, vitae pellentesque magna. Phasellus dolor metus, laoreet ac convallis sit amet, efficitur sed dolor.</p>
     </div>
 
-    <div class="sun">
+    <div class="moon">
 
     </div>
 
-    <div class="gumamela">
+    <div class="blood">
 
     </div>
 </body>
